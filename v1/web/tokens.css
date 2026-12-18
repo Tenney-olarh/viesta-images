@@ -1,0 +1,15 @@
+:root {
+  --vs-indigo: #1A1147;
+  --vs-blue: #3D60F0;
+  --vs-violet: #7C3AC6;
+  --vs-magenta: #C9439F;
+  --vs-coral: #FC7C64;
+  --vs-slate: #3C394D;
+  --vs-paper: #FFFFFF;
+  --vs-mist: #F4F3FA;
+  --vs-lavender: #CFC8E8;
+  --vs-hairline: #E6E3F2;
+  --vs-gradient: linear-gradient(90deg, #3D60F0 0%, #7C3AC6 45%, #C9439F 72%, #FC7C64 100%);
+  --vs-font-display: "Urbanist", "Inter", system-ui, sans-serif;
+  --vs-font-ui: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
